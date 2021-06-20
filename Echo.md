@@ -4,7 +4,7 @@ The pages that follow describe the methods through which our small group of inde
 
 ## Summary
 
-1. Format an SD card with this image: [debian-sd.tgz](https://mega.nz/#!dpASzSTD!9uYMQeIt7UOey1ni40FrhMuOihfT5YBySGU8Bgpm6IQ) ([mirror](http://f.vanderpot.com/echo/debian-sd.tgz))
+1. Format an SD card with this image: [debian-sd.tgz](https://mega.nz/#!dpASzSTD!9uYMQeIt7UOey1ni40FrhMuOihfT5YBySGU8Bgpm6IQ) ([mirror1](http://f.vanderpot.com/echo/debian-sd.tgz)) ([mirror2](https://mega.nz/file/dFtCVIrS#9uYMQeIt7UOey1ni40FrhMuOihfT5YBySGU8Bgpm6IQ))
 
 2. Connect an SD card adapter to the Amazon Echo debug pins as outlined in this diagram:
 
