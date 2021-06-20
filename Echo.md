@@ -27,7 +27,7 @@ root:echo
 ## Resources
 
 * The [Whitepaper](https://vanderpot.com/Clinton_Cook_Paper.pdf) Ike Clinton and Lance Cook Co-Authored
-* [Echo Internal Filesystem](https://mega.nz/#!gk5FFKxT!NJTh20N3xkS8P_cRos05CWvE9KgACHc-lrUZJKiZKN8) ([mirror](http://f.vanderpot.com/echo/emmc.img))
-* [Bootable SD Card Image](https://mega.nz/#!dpASzSTD!9uYMQeIt7UOey1ni40FrhMuOihfT5YBySGU8Bgpm6IQ) ([mirror](http://f.vanderpot.com/echo/debian-sd.tgz))
+* [Echo Internal Filesystem](https://mega.nz/#!gk5FFKxT!NJTh20N3xkS8P_cRos05CWvE9KgACHc-lrUZJKiZKN8) ([mirror](http://f.vanderpot.com/echo/emmc.img)) ([mirror2](https://mega.nz/file/AF1EUCiJ#NJTh20N3xkS8P_cRos05CWvE9KgACHc-lrUZJKiZKN8)
+* [Bootable SD Card Image](https://mega.nz/#!dpASzSTD!9uYMQeIt7UOey1ni40FrhMuOihfT5YBySGU8Bgpm6IQ) ([mirror](http://f.vanderpot.com/echo/debian-sd.tgz)) ([mirror2](https://mega.nz/file/dFtCVIrS#9uYMQeIt7UOey1ni40FrhMuOihfT5YBySGU8Bgpm6IQ))
 * [The echoroot project](https://andrerh.gitlab.io/echoroot/)
 
